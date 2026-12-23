@@ -2,9 +2,15 @@
 
 Jersey design templates and resources by HIMURA / CTR-V DEV TEAM.
 
-## Status
+## Featured Template
 
-Template files are being prepared. Editable source files will be added after review.
+### Comeback Stronger — Surakarta
+
+Clean white jersey template with gold accents.
+
+![Comeback Stronger Surakarta](preview-comeback-stronger-surakarta.png)
+
+Preview only. Editable source files are available for buyers — contact HIMURA to order.
 
 ## Contact
 
